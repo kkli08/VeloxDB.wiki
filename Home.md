@@ -174,6 +174,11 @@ db->Close();
 
 ![](https://github.com/kkli08/VeloxDB/blob/main/Benchmark/put_throughput/put_throughput.png)
 
+### `VeloxDB::Get` latency with different `Memtable` size
+![](https://github.com/kkli08/VeloxDB/blob/main/Benchmark/get_latency/get_latency.png)
+
+### `VeloxDB::Scan` throughput with different `Memtable` size
+![](https://github.com/kkli08/VeloxDB/blob/main/Benchmark/scan_throughput/scan_throughput.png)
 
 ## SST Files Layout
 ```
