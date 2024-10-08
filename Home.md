@@ -5,7 +5,8 @@ VeloxDB is a persistent key-value store database library. It designed to store
 key-value pairs and allow efficient retrieval based on the key. This system is 
 inspired by modern databases like [LevelDB](https://github.com/google/leveldb) 
 and [RocksDB](https://github.com/facebook/rocksdb), and supports multiple data 
-types using C++ Templates and Protocol Buffers.
+types using C++ Templates and Protocol Buffers. Check out the online [documentation](https://kkli08.github.io/VeloxDB/)
+for VeloxDB.
 
 ## Database Operations
 
